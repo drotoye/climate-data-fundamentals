@@ -10,12 +10,9 @@ Day 1 project in a 30-day Climate Python portfolio.
 ## Dataset
 NASA POWER Daily Point Data (T2M: 2m air temperature in °C)
 
-## Run
+## Run 
 ```bash
-pip install -r requirements.txt
-python src/download_power.py
+pip install -r requirements.txt 
+python src/download_power.py    ##(Day 1)
 
-
-## CLI usage (Day 2)
-```bash
-python src/power_cli.py --lat 36.1156 --lon -97.0584 --start 20230101 --end 20231231 --params T2M,PRECTOTCORR
+python src/power_cli.py --lat 36.1156 --lon -97.0584 --start 20230101 --end 20231231 --params T2M,PRECTOTCORR ## CLI usage (Day 2)
