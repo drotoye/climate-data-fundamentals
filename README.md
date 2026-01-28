@@ -27,6 +27,19 @@ Note: using 2023 only, the monthly climatology here is a single-year baseline fo
 - Computed time mean
 - Saved a NetCDF output and a map figure
 
+## Day 5: Spatial averaging and climatological cycle
+
+We computed:
+- a spatially averaged temperature time series over a regional subset
+- a monthly climatological cycle from that spatial mean
+
+Interpretation:
+The spatial mean smooths out local variability and highlights large-scale temporal signals.
+The monthly climatology captures the seasonal cycle and removes short-term weather noise.
+
+These diagnostics are foundational for detecting anomalies, extremes, and land–atmosphere coupling.
+
+
 
 ## Run 
 ```bash
@@ -38,5 +51,7 @@ python src/power_cli.py --lat 36.1156 --lon -97.0584 --start 20230101 --end 2023
 python src/day03_anomalies.py ## Day 3 Rolling means
 
 python src/day04_xarray_map.py ## Day 4 xarray
+
+python src/day05_spatial_stats.py
 
 
